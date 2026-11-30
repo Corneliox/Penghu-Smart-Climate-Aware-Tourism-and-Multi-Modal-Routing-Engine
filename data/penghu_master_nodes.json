@@ -4374,7 +4374,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/347032.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/347032.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -11440,28 +11440,6 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_attractions_Attraction_A15010200H_000033",
-    "source": "Taiwan_Gov_OpenData",
-    "node_role": "attraction_node",
-    "category": "attractions",
-    "title": "蔡廷蘭進士第 / 蔡廷蘭進士第 (Penghu Spot)",
-    "name_zh": "蔡廷蘭進士第",
-    "name_en": "蔡廷蘭進士第 (Penghu Spot)",
-    "brand": null,
-    "latitude": 23.55065,
-    "longitude": 119.61155,
-    "opening_hours": "",
-    "description": "蔡廷蘭是澎湖第一位進士，本名蔡崇文，廷蘭是他的別號，學者稱他為秋園先生。他在1845年中進士，不僅是澎湖第一位進士，也是唯一的進士。也因如此，蔡廷蘭的成功帶動澎湖的學風，他也曾在台南崇文、引心及澎湖文石等書院講學多年，對澎湖教育的發展功不可沒。蔡廷蘭著名的文學作品有1835 年因遭遇颱風漂流越南，，將海上歷險及越南風情寫成《海南雜著》一書，至今有俄、法、日、越文版發行。這座進士第是蔡廷蘭在中進士的隔年返鄉祭祖於舊居旁邊興建的。建築物總共佔地約51坪，形狀接近正方形，是四面有房、中間有著天井的澎湖傳統式民宅，正面中央的門楣還有一面玄武岩石匾，刻有「進士第」三個大字。最特別的是在廂房的屋頂採用燕尾屋脊作法，表現出官宅的特殊性，也是澎湖民宅中少有燕尾作法的宅邸。在進士第東側的老房子是蔡廷蘭出生的地方，門楣上有「瓊琚園林」字樣，代表蔡家是由金門瓊林移居而來，屋內正廳還有澎湖廳前後任通判聯名所贈的匾額「鄉國善士」，表揚著他對澎湖賑災的貢獻。",
-    "fee_info": "無",
-    "is_free": null,
-    "has_ac": null,
-    "has_wikipedia": false,
-    "wiki_url_zh": null,
-    "wiki_url_en": null,
-    "image_url": "https://www.penghu-nsa.gov.tw/FileDownload/TravelInformation/NotSet/20230201160059188055.jpg",
-    "weight_scale": 1.0
-  },
-  {
     "node_id": "GOV_attractions_Attraction_A15010200H_000034",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "attraction_node",
@@ -13376,6 +13354,28 @@
     "weight_scale": 1.0
   },
   {
+    "node_id": "GOV_attractions_Attraction_A25000000E_000022",
+    "source": "Taiwan_Gov_OpenData",
+    "node_role": "attraction_node",
+    "category": "attractions",
+    "title": "蔡廷蘭進士第 / 蔡廷蘭進士第 (Penghu Spot)",
+    "name_zh": "蔡廷蘭進士第",
+    "name_en": "蔡廷蘭進士第 (Penghu Spot)",
+    "brand": null,
+    "latitude": 23.55065,
+    "longitude": 119.61155,
+    "opening_hours": "",
+    "description": "蔡廷蘭進士第為澎湖唯一一間進士宅第，在地稱之為「海上科名第一家」。蔡廷蘭進士第是蔡廷蘭高中進士後，返鄉起造為光宗耀祖。至今已有餘百年歷史，期間因後代無人居住及管理，以致宅第坍方塌落，近乎宅第上半的磚瓦全部坍方，蔡廷蘭為在地重要文化歷史，故澎湖縣文化局歷經多年與所有權人聯繫進行協商整合，最終於100-101年進行整修工程，並於102年開始開放參觀。蔡廷蘭出生於1801年，七歲能文，十三歲考中秀才，十四歲補為澎湖聽廩生，十五歲通過科考得鄉試資格。蔡廷蘭共四赴福州鄉試皆落榜，分別於十六歲、二十五歲、三十五歲、三十七歲，其中第三次赴福州鄉試落榜回澎時遭遇颱風，船隻飄抵越南，相傳當時越南王對蔡廷蘭熱情款待，不願使其離去，因而不願及時派船隻送蔡廷蘭返程，蔡廷蘭因日日思念家鄉母親而日漸消瘦，懇請越南王同意讓其由陸路返程，越南王見蔡廷蘭身體狀況欠佳才同意其請求。蔡廷蘭經由138天的徒步路程才抵達廈門搭船回澎，並將路途中的所見所聞、人文風景、旅途歷程皆記錄下來，返鄉後將其撰寫成《海南雜著》一書，是現今研究當時越南情勢的重要文獻，因此在其後擁有多達四種以上譯本。1837年蔡廷蘭三十七歲四赴福州鄉試高中舉人取得會試資格，並於四十四歲(1844)進京會試卻因「貢士覆試」被評為不列等，無法參加當年殿試。四十五歲(1845)時，因加開北京紫禁城保和殿乙巳恩科補殿試，再度赴京考試，考中二甲 61 名，賜進士出身，即用知縣，分發江西省。隔年(1846)回澎於舊宅旁興建「進士第」，並贈送澎湖天后宮一「功庇斯文」匾，感謝媽祖庇祐他們這些往返海上應考的文人旅程順利，成功歸來。蔡廷蘭於五十九歲(1859)，卒於江西省豐城縣知縣任內。蔡廷蘭進士地為一「一落四櫸頭」閩南式建築，屋脊以官宅形式燕尾脊起造，兩側廂房為圓形馬背式作法，宅第中其他建築起造手法與其他古厝民宅有所不同，如：過水庭、人丁字鋪磚、半天井、剪黏藝術、門印、三官六扇門等，皆為一般民宅無法所見到的建築手法。",
+    "fee_info": "無",
+    "is_free": null,
+    "has_ac": null,
+    "has_wikipedia": false,
+    "wiki_url_zh": null,
+    "wiki_url_en": null,
+    "image_url": "https://map.culture.tw/com/upload/baseImage/2025-01-15/25059f50-67b0-467a-a32e-0ddf3436c04a/DSCF0081.jpg",
+    "weight_scale": 1.0
+  },
+  {
     "node_id": "GOV_attractions_Attraction_A25000000E_000026",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "attraction_node",
@@ -14722,28 +14722,6 @@
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
-    "title": "小島家早午餐【馬公市】 / 小 Island家早午餐【馬公市】",
-    "name_zh": "小島家早午餐【馬公市】",
-    "name_en": "小 Island家早午餐【馬公市】",
-    "brand": null,
-    "latitude": 23.52226,
-    "longitude": 119.60095,
-    "opening_hours": "",
-    "description": "小島上的那些小事 有喝的有吃的。 還有一起走過的夏天。 不定期公休。 預約電話0933868639。0919035095",
-    "fee_info": null,
-    "is_free": null,
-    "has_ac": true,
-    "has_wikipedia": false,
-    "wiki_url_zh": null,
-    "wiki_url_en": null,
-    "image_url": "https://www.penghu-nsa.gov.tw/images/module/travel2/default_pic.jpg",
-    "weight_scale": 1.0
-  },
-  {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000064",
-    "source": "Taiwan_Gov_OpenData",
-    "node_role": "shelter_node",
-    "category": "restaurants",
     "title": "吉福小籠湯包【馬公市】 / 吉福小籠湯包【馬公市】 (Penghu Spot)",
     "name_zh": "吉福小籠湯包【馬公市】",
     "name_en": "吉福小籠湯包【馬公市】 (Penghu Spot)",
@@ -14762,7 +14740,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000065",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000064",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14784,7 +14762,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000066",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000065",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14806,7 +14784,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000067",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000066",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14828,7 +14806,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000068",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000067",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14850,7 +14828,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000069",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000068",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14872,7 +14850,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000070",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000069",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14894,7 +14872,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000071",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000070",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14916,7 +14894,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000072",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000071",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14938,7 +14916,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000073",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000072",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14960,7 +14938,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000074",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000073",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -14982,7 +14960,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000075",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000074",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15004,7 +14982,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000076",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000075",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15026,7 +15004,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000077",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000076",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15048,7 +15026,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000078",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000077",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15070,7 +15048,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000079",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000078",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15092,7 +15070,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000080",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000079",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15114,7 +15092,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000081",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000080",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15136,7 +15114,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000082",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000081",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15158,7 +15136,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000083",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000082",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15180,7 +15158,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000084",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000083",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15202,7 +15180,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000085",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000084",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15224,7 +15202,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000086",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000085",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15246,7 +15224,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000087",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000086",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15268,7 +15246,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000088",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000087",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15280,6 +15258,28 @@
     "longitude": 119.58514,
     "opening_hours": "",
     "description": "因應防疫人人有責.愛大家更要保護自己.即日起入店請配合戴好口罩.實聯制.拿起隨身手機掃一掃QR 謝謝大家一同配合",
+    "fee_info": null,
+    "is_free": null,
+    "has_ac": true,
+    "has_wikipedia": false,
+    "wiki_url_zh": null,
+    "wiki_url_en": null,
+    "image_url": "https://www.penghu-nsa.gov.tw/images/module/travel2/default_pic.jpg",
+    "weight_scale": 1.0
+  },
+  {
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000088",
+    "source": "Taiwan_Gov_OpenData",
+    "node_role": "shelter_node",
+    "category": "restaurants",
+    "title": "嚎鯎海味館【馬公市】 / 嚎鯎海味館【馬公市】 (Penghu Spot)",
+    "name_zh": "嚎鯎海味館【馬公市】",
+    "name_en": "嚎鯎海味館【馬公市】 (Penghu Spot)",
+    "brand": null,
+    "latitude": 23.55711,
+    "longitude": 119.59414,
+    "opening_hours": "",
+    "description": "為您服務是濠誠的榮幸",
     "fee_info": null,
     "is_free": null,
     "has_ac": true,
@@ -15338,28 +15338,6 @@
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
-    "title": "369漁樂世界 碳烤熱炒美食【馬公市】 / 369漁樂世界 碳烤熱炒美食【馬公市】 (Penghu Spot)",
-    "name_zh": "369漁樂世界 碳烤熱炒美食【馬公市】",
-    "name_en": "369漁樂世界 碳烤熱炒美食【馬公市】 (Penghu Spot)",
-    "brand": null,
-    "latitude": 23.55152,
-    "longitude": 119.61554,
-    "opening_hours": "",
-    "description": "碳烤，舒適BBQ / 霸氣活海鮮",
-    "fee_info": null,
-    "is_free": null,
-    "has_ac": true,
-    "has_wikipedia": false,
-    "wiki_url_zh": null,
-    "wiki_url_en": null,
-    "image_url": "https://www.penghu-nsa.gov.tw/images/module/travel2/default_pic.jpg",
-    "weight_scale": 1.0
-  },
-  {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000092",
-    "source": "Taiwan_Gov_OpenData",
-    "node_role": "shelter_node",
-    "category": "restaurants",
     "title": "雲泰（泰式料理）【馬公市】 / 雲泰（泰式料理）【馬公市】 (Penghu Spot)",
     "name_zh": "雲泰（泰式料理）【馬公市】",
     "name_en": "雲泰（泰式料理）【馬公市】 (Penghu Spot)",
@@ -15378,7 +15356,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000093",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000092",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15400,7 +15378,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000094",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000093",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15422,7 +15400,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000096",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000095",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15444,7 +15422,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000097",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000096",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15466,7 +15444,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000098",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000097",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15488,7 +15466,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000099",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000098",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15510,7 +15488,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000100",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000099",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15532,7 +15510,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000103",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000102",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15554,7 +15532,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000104",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000103",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15576,7 +15554,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000105",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000104",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15598,7 +15576,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000108",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000107",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15620,7 +15598,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000109",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000108",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15642,7 +15620,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000110",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000109",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15664,7 +15642,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000111",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000110",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15686,7 +15664,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000112",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000111",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15708,7 +15686,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000113",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000112",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15730,7 +15708,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000114",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000113",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15752,7 +15730,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000115",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000114",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15774,7 +15752,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000118",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000117",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15796,7 +15774,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000119",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000118",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15818,7 +15796,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000120",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000119",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15840,7 +15818,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000121",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000120",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15862,7 +15840,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000122",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000121",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15884,7 +15862,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000123",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000122",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15906,7 +15884,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000124",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000123",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15928,7 +15906,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000125",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000124",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15950,7 +15928,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000126",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000125",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -15976,28 +15954,6 @@
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
-    "title": "魚好刺身專門店【西嶼鄉】 / 魚好刺身專門 Store【西 Island鄉】",
-    "name_zh": "魚好刺身專門店【西嶼鄉】",
-    "name_en": "魚好刺身專門 Store【西 Island鄉】",
-    "brand": null,
-    "latitude": 23.60498,
-    "longitude": 119.51855,
-    "opening_hours": "",
-    "description": "澎湖當地新鮮漁獲，製作出的料理",
-    "fee_info": null,
-    "is_free": null,
-    "has_ac": true,
-    "has_wikipedia": false,
-    "wiki_url_zh": null,
-    "wiki_url_en": null,
-    "image_url": "https://www.penghu-nsa.gov.tw/images/module/travel2/default_pic.jpg",
-    "weight_scale": 1.0
-  },
-  {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000129",
-    "source": "Taiwan_Gov_OpenData",
-    "node_role": "shelter_node",
-    "category": "restaurants",
     "title": "詠華香炸物販賣所 / 詠華香炸物販賣所 (Penghu Spot)",
     "name_zh": "詠華香炸物販賣所",
     "name_en": "詠華香炸物販賣所 (Penghu Spot)",
@@ -16016,7 +15972,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000130",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000128",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16038,7 +15994,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000131",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000129",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16060,7 +16016,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000132",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000130",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16082,7 +16038,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000134",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000132",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16104,7 +16060,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000135",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000133",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16126,7 +16082,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000136",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000134",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16148,7 +16104,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000137",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000135",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16170,7 +16126,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000138",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000136",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16192,7 +16148,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000139",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000137",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16214,7 +16170,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000140",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000138",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16236,7 +16192,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000141",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000139",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16258,7 +16214,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000142",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000140",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16280,7 +16236,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000143",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000141",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16302,7 +16258,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000144",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000142",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16324,7 +16280,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000145",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000143",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16346,7 +16302,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000146",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000144",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16368,7 +16324,7 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_restaurants_Restaurant_A15010200H_000147",
+    "node_id": "GOV_restaurants_Restaurant_A15010200H_000145",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "shelter_node",
     "category": "restaurants",
@@ -16826,7 +16782,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56288.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56288.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17200,7 +17156,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/199474.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/199474.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17288,7 +17244,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56562.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56562.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17310,7 +17266,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/281499.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/281499.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17508,7 +17464,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56664.png?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56664.png?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17574,7 +17530,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56710.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56710.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17728,7 +17684,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56741.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56741.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -17904,7 +17860,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56918.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/56918.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18168,7 +18124,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/68747.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/68747.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18498,7 +18454,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57251.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57251.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18520,7 +18476,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57260.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57260.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18542,7 +18498,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57262.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57262.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18630,7 +18586,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/304859.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/304859.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18696,7 +18652,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57377.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57377.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18740,7 +18696,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/148851.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/148851.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -18784,7 +18740,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57416.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57416.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19356,7 +19312,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/147664.jpeg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/147664.jpeg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19378,7 +19334,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57776.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57776.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19488,7 +19444,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/148781.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/148781.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19620,7 +19576,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57894.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/57894.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19686,7 +19642,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58006.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58006.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19730,7 +19686,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/77678.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/77678.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19950,7 +19906,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184785.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184785.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -19972,7 +19928,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58170.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58170.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20060,7 +20016,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58215.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58215.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20192,7 +20148,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/183296.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/183296.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20346,7 +20302,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/76264.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/76264.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20412,7 +20368,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58446.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58446.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20434,7 +20390,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58457.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58457.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20522,7 +20478,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/127594.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/127594.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20610,7 +20566,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58604.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58604.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20632,7 +20588,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/146957.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/146957.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20676,7 +20632,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58647.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58647.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20786,7 +20742,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58713.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58713.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20852,7 +20808,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58772.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/58772.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -20940,7 +20896,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/354469.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/354469.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21116,7 +21072,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/199693.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/199693.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21358,7 +21314,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/78703.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/78703.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21424,7 +21380,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59135.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59135.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21600,7 +21556,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59241.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59241.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21644,7 +21600,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59272.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59272.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21688,7 +21644,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59291.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59291.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21842,7 +21798,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59496.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59496.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -21974,7 +21930,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59549.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59549.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -22370,7 +22326,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59738.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59738.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -22392,7 +22348,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59744.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59744.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -22656,7 +22612,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59914.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/59914.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -22678,7 +22634,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/154535.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/154535.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -22986,7 +22942,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/100385.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/100385.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -23030,7 +22986,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60116.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60116.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -23052,7 +23008,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/80530.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/80530.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -23162,7 +23118,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60178.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60178.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -23228,7 +23184,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60226.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60226.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -23316,7 +23272,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60317.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60317.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -23382,7 +23338,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60362.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60362.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -24614,7 +24570,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60896.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60896.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -24658,7 +24614,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60942.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60942.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -24834,7 +24790,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60971.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/60971.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26022,7 +25978,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/61704.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/61704.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26242,7 +26198,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/61811.png?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/61811.png?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26352,7 +26308,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/61915.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/61915.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26396,7 +26352,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184782.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184782.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26770,7 +26726,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/173489.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/173489.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26836,7 +26792,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/146330.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/146330.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26924,7 +26880,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62317.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62317.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -26990,7 +26946,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/78665.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/78665.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -27100,7 +27056,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62414.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62414.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -27210,7 +27166,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/94841.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/94841.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -27408,7 +27364,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62642.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62642.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -27452,7 +27408,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62661.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62661.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -27760,7 +27716,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/317711.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/317711.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -27804,7 +27760,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62782.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62782.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28134,7 +28090,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62937.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/62937.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28310,7 +28266,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63044.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63044.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28354,7 +28310,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63048.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63048.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28464,7 +28420,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/100086.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/100086.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28530,7 +28486,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63075.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63075.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28574,7 +28530,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63087.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63087.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28662,7 +28618,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63172.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63172.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28882,7 +28838,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63342.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63342.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28948,7 +28904,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63385.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/63385.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -28970,7 +28926,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184793.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184793.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -29256,7 +29212,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/68253.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/68253.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -29300,7 +29256,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184281.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/184281.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -29630,7 +29586,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/78518.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/78518.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30158,7 +30114,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/164143.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/164143.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30202,7 +30158,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350521.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350521.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30356,7 +30312,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/179654.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/179654.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30510,7 +30466,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/101507.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/101507.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30532,7 +30488,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/101739.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/101739.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30598,7 +30554,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/75857.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/75857.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -30752,7 +30708,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349317.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349317.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -31830,7 +31786,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/133682.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/133682.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -32028,7 +31984,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/98677.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/98677.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -32138,7 +32094,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/304773.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/304773.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -33502,7 +33458,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/126157.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/126157.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -33700,7 +33656,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/250272.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/250272.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -33722,7 +33678,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/250668.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/250668.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -34756,7 +34712,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349900.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349900.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -34976,7 +34932,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/129793.JPG?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/129793.JPG?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -34998,7 +34954,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/307686.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/307686.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -36582,7 +36538,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/180899.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/180899.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -36806,28 +36762,6 @@
     "weight_scale": 1.0
   },
   {
-    "node_id": "GOV_hotels_Hotel_A15010000H_030995",
-    "source": "Taiwan_Gov_OpenData",
-    "node_role": "hotel_node",
-    "category": "hotels",
-    "title": "潮鋒文旅民宿 / 潮鋒文旅 B&B Homestay",
-    "name_zh": "潮鋒文旅民宿",
-    "name_en": "潮鋒文旅 B&B Homestay",
-    "brand": null,
-    "latitude": 23.5836427,
-    "longitude": 119.5826518,
-    "opening_hours": "",
-    "description": "位於澎湖縣的民宿",
-    "fee_info": null,
-    "is_free": null,
-    "has_ac": true,
-    "has_wikipedia": false,
-    "wiki_url_zh": null,
-    "wiki_url_en": null,
-    "image_url": null,
-    "weight_scale": 1.0
-  },
-  {
     "node_id": "GOV_hotels_Hotel_A15010000H_031007",
     "source": "Taiwan_Gov_OpenData",
     "node_role": "hotel_node",
@@ -36956,7 +36890,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349591.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349591.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -37154,7 +37088,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/268658.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/268658.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -37388,28 +37322,6 @@
     "brand": null,
     "latitude": 23.5823171,
     "longitude": 119.6571596,
-    "opening_hours": "",
-    "description": "位於澎湖縣的民宿",
-    "fee_info": null,
-    "is_free": null,
-    "has_ac": true,
-    "has_wikipedia": false,
-    "wiki_url_zh": null,
-    "wiki_url_en": null,
-    "image_url": null,
-    "weight_scale": 1.0
-  },
-  {
-    "node_id": "GOV_hotels_Hotel_A15010000H_031561",
-    "source": "Taiwan_Gov_OpenData",
-    "node_role": "hotel_node",
-    "category": "hotels",
-    "title": "旅澄民宿 / 旅澄 B&B Homestay",
-    "name_zh": "旅澄民宿",
-    "name_en": "旅澄 B&B Homestay",
-    "brand": null,
-    "latitude": 23.5349976,
-    "longitude": 119.6036277,
     "opening_hours": "",
     "description": "位於澎湖縣的民宿",
     "fee_info": null,
@@ -38078,7 +37990,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/172346.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/172346.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -39090,7 +39002,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/307486.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/307486.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -39288,7 +39200,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/283034.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/283034.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -39310,7 +39222,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/323915.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/323915.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -40784,7 +40696,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/221844.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/221844.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -40982,7 +40894,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350005.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350005.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -41554,7 +41466,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/284422.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/284422.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -41642,7 +41554,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350309.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350309.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -42280,7 +42192,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/337462.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/337462.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -42984,7 +42896,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349211.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349211.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -43160,7 +43072,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/327858.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/327858.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -43336,7 +43248,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/296431.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/296431.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -44040,7 +43952,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/334459.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/334459.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -44084,7 +43996,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/301897.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/301897.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -44106,7 +44018,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/301892.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/301892.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -44216,7 +44128,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350468.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/350468.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -45074,7 +44986,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/325215.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/325215.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -45096,7 +45008,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/329223.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/329223.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -45294,7 +45206,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349869.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/349869.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -45558,7 +45470,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/333381.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/333381.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -45822,7 +45734,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/340661.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/340661.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -45844,7 +45756,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/351303.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/351303.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -46042,7 +45954,7 @@
     "has_wikipedia": false,
     "wiki_url_zh": null,
     "wiki_url_en": null,
-    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/357469.jpg?v=20261121",
+    "image_url": "https://taiwan.taiwanstay.net.tw/twpic/357469.jpg?v=20261129",
     "weight_scale": 1.0
   },
   {
@@ -46102,6 +46014,28 @@
     "longitude": 119.6034098,
     "opening_hours": "",
     "description": "在鎖港的民宿",
+    "fee_info": null,
+    "is_free": null,
+    "has_ac": true,
+    "has_wikipedia": false,
+    "wiki_url_zh": null,
+    "wiki_url_en": null,
+    "image_url": null,
+    "weight_scale": 1.0
+  },
+  {
+    "node_id": "GOV_hotels_Hotel_A15010000H_039961",
+    "source": "Taiwan_Gov_OpenData",
+    "node_role": "hotel_node",
+    "category": "hotels",
+    "title": "吾居吳宿包棟民宿 / 吾居吳宿包棟 B&B Homestay",
+    "name_zh": "吾居吳宿包棟民宿",
+    "name_en": "吾居吳宿包棟 B&B Homestay",
+    "brand": null,
+    "latitude": 23.568535,
+    "longitude": 119.56787,
+    "opening_hours": "",
+    "description": "在澎湖巷弄間的一間民宿",
     "fee_info": null,
     "is_free": null,
     "has_ac": true,
