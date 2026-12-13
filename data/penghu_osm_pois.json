@@ -7524,7 +7524,7 @@
     "name_zh": "星巴克",
     "name_en": "Starbucks",
     "brand": "星巴克",
-    "opening_hours": "Mo-Su 07:70-21:30",
+    "opening_hours": "Mo-Su 07:00-21:30",
     "wheelchair": null,
     "air_conditioning": null,
     "latitude": 23.5678433,
@@ -7549,7 +7549,7 @@
       "name": "星巴克",
       "name:en": "Starbucks",
       "name:zh": "星巴克",
-      "opening_hours": "Mo-Su 07:70-21:30",
+      "opening_hours": "Mo-Su 07:00-21:30",
       "operator": "悠旅生活事業股份有限公司",
       "phone": "+886 6 926 8509",
       "takeaway": "yes"
